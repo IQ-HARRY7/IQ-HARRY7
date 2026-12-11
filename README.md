@@ -1,10 +1,7 @@
-
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
+<tr><td colspan="3" align="center" valign="bottom"><img src="./assets/header.png" alt="IQ HARRY profile header" width="100%" /></td></tr>
 <tr>
-<td colspan="3" align="center"><img src="./assets/header.png" alt="IQ HARRY profile header" width="100%" /></td>
-</tr>
-<tr>
-<td width="32" valign="top" align="center"><img src="./assets/side-left.png" alt="" width="20" height="6000" /></td>
+<td width="56" valign="top" align="left"><img src="./assets/side-left.png" alt="" width="56" height="9600" /></td>
 <td valign="top">
 <h1 align="center">IQ HARRY</h1>
 <p align="center"><strong>ANDROID &amp; LINUX SYSTEMS DEVELOPER</strong><br />📍 India &nbsp;·&nbsp; 📱 Android internals &nbsp;·&nbsp; ⚡ System performance &nbsp;·&nbsp; 🐧 Linux tooling</p>
@@ -26,15 +23,13 @@
 <h2>🌐 Find Me Online</h2>
 <p align="center"><a href="https://github.com/IQ-HARRY7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a> <a href="https://www.instagram.com/real__iq_harry7/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a> <a href="https://youtube.com/@iq_harry.1"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a> <a href="https://www.facebook.com/share/1F3WgrwFt3/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a></p>
 <h2>📊 GitHub Overview</h2>
-<p align="center"><a href="https://github.com/IQ-HARRY7"><img src="https://github-readme-stats.vercel.app/api?username=IQ-HARRY7&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=false&amp;rank_icon=github&amp;theme=dark&amp;hide_border=true&amp;card_width=248&amp;custom_title=GitHub%20Statistics" width="248" alt="GitHub statistics for IQ-HARRY7" /></a></p>
+<p align="center"><a href="https://github.com/IQ-HARRY7"><img src="https://gitshine.com/api?username=IQ-HARRY7&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=false&amp;rank_icon=percentile&amp;theme=dark&amp;hide_border=true&amp;card_width=248&amp;custom_title=GitHub%20Statistics" width="248" alt="GitHub statistics for IQ-HARRY7" /></a></p>
 <p align="center"><img src="https://streak-stats.demolab.com/?user=IQ-HARRY7&amp;theme=dark&amp;hide_border=true&amp;card_width=248&amp;card_height=160" width="248" alt="GitHub contribution streak for IQ-HARRY7" /></p>
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IQ-HARRY7&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;card_width=248&amp;langs_count=6" width="248" alt="Most used languages for IQ-HARRY7" /></p>
+<p align="center"><img src="https://gitshine.com/api/top-langs/?username=IQ-HARRY7&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;card_width=248&amp;langs_count=6" width="248" alt="Most used languages for IQ-HARRY7" /></p>
 <h2>✉️ Say Hello</h2>
 <p align="center">Have something interesting to share? Feel free to reach out.<br /><a href="mailto:sahubalarama739@gmail.com">sahubalarama739@gmail.com</a></p>
 </td>
-<td width="32" valign="top" align="center"><img src="./assets/side-right.png" alt="" width="20" height="6000" /></td>
+<td width="56" valign="top" align="right"><img src="./assets/side-right.png" alt="" width="56" height="9600" /></td>
 </tr>
-<tr>
-<td colspan="3" align="center"><img src="./assets/footer.png" alt="IQ HARRY profile footer" width="100%" /></td>
-</tr>
+<tr><td colspan="3" align="center" valign="top"><img src="./assets/footer.png" alt="IQ HARRY profile footer" width="100%" /></td></tr>
 </table>

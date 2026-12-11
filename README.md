@@ -3,7 +3,7 @@
 <tr>
 <td width="76" valign="top" align="left"><img src="./assets/side-left.png" alt="" width="76" height="12000" /></td>
 <td valign="top">
-<h1 align="center">IQ HARRY</h1>
+<h1 align="center">IQ HARRY ❄️ </h1>
 <p align="center"><strong>ANDROID &amp; LINUX SYSTEMS DEVELOPER</strong><br />📍 India &nbsp;·&nbsp; 📱 Android internals &nbsp;·&nbsp; ⚡ System performance &nbsp;·&nbsp; 🐧 Linux tooling</p>
 <h2>👋 A Little About Me</h2>
 <p>Hey, I'm <strong>IQ HARRY</strong>! I enjoy getting under the hood of Android and Linux, figuring out how things work, and making systems run a little better. I'm especially interested in Android internals, performance tuning, and practical Linux workflows. I mainly work with Java and Android manifest-level development, and I enjoy learning by building, testing, and troubleshooting real systems.</p>

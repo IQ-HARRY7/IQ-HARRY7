@@ -1,7 +1,7 @@
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr><td colspan="3" align="center" valign="bottom"><img src="./assets/header.png" alt="IQ HARRY profile header" width="100%" /></td></tr>
 <tr>
-<td width="56" valign="top" align="left"><img src="./assets/side-left.png" alt="" width="56" height="3000" /></td>
+<td width="76" valign="top" align="left"><img src="./assets/side-left.png" alt="" width="76" height="12000" /></td>
 <td valign="top">
 <h1 align="center">IQ HARRY</h1>
 <p align="center"><strong>ANDROID &amp; LINUX SYSTEMS DEVELOPER</strong><br />📍 India &nbsp;·&nbsp; 📱 Android internals &nbsp;·&nbsp; ⚡ System performance &nbsp;·&nbsp; 🐧 Linux tooling</p>
@@ -29,7 +29,7 @@
 <h2>✉️ Say Hello</h2>
 <p align="center">Have something interesting to share? Feel free to reach out.<br /><a href="mailto:sahubalarama739@gmail.com">sahubalarama739@gmail.com</a></p>
 </td>
-<td width="56" valign="top" align="right"><img src="./assets/side-right.png" alt="" width="56" height="3000" /></td>
+<td width="76" valign="top" align="right"><img src="./assets/side-right.png" alt="" width="76" height="12000" /></td>
 </tr>
 <tr><td colspan="3" align="center" valign="top"><img src="./assets/footer.png" alt="IQ HARRY profile footer" width="100%" /></td></tr>
 </table>
